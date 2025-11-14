@@ -1,0 +1,97 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1" />
+<title>Thank You Order Page</title>
+<style>
+  body {
+    background-color: #f9f1e7; /* cream lembut sesuai gambar */
+    font-family: Arial, Helvetica, sans-serif;
+    margin: 30px;
+    color: #000000;
+  }
+
+  .container {
+    max-width: 600px;
+    margin: auto;
+  }
+
+  h1 {
+    font-weight: bold;
+    font-size: 28px;
+    text-align: center;
+    margin-bottom: 8px;
+    border-bottom: 1px solid #9dbdc5; /* garis bawah biru muda */
+    padding-bottom: 6px;
+  }
+
+  p, li {
+    font-size: 14px;
+    line-height: 1.5;
+    margin: 6px 0;
+  }
+
+  .section-title {
+    color: #d26b44; /* kira-kira warna oranye / coklat kemerahan */
+    font-weight: bold;
+    margin-top: 16px;
+    margin-bottom: 4px;
+  }
+
+  .label-bold {
+    font-weight: bold;
+  }
+
+  .highlight {
+    font-weight: bold;
+  }
+
+  /* Garis pembatas di bawah section Your Information dan Your pizza */
+  .divider {
+    border-bottom: 1px solid #c36a43; /* oranye kemerahan */
+    margin: 12px 0;
+  }
+
+  footer {
+    margin-top: 30px;
+    font-size: 12px;
+    color: #555;
+    border-top: 1px solid #c36a43; /* oranye kemerahan */
+    padding-top: 10px;
+    font-style: italic;
+  }
+</style>
+</head>
+<body>
+  <div class="container">
+    <h1>THANK YOU</h1>
+    <p>Thank you for ordering from Black Goose Bistro. We have received the following information about your order:</p>
+
+    <div class="section-title">Your Information</div>
+    <div>
+      <p><span class="label-bold">Name:</span> Jennifer Robbins</p>
+      <p><span class="label-bold">Address:</span> 123 Street</p>
+      <p><span class="label-bold">Telephone number:</span> 555-1212</p>
+      <p><span class="label-bold">Email Address:</span> jen@example.com</p>
+    </div>
+
+    <p><span class="highlight">Delivery instructions:</span> Ring the middle buzzer. If nobody answers, text me.</p>
+
+    <div class="divider"></div>
+
+    <div class="section-title">Your pizza</div>
+    <div>
+      <p><span class="label-bold">Crust:</span> white</p>
+      <p><span class="label-bold">Toppings:</span> red sauce, mozzarella, pepperoni, mushrooms</p>
+      <p><span class="label-bold">Number:</span> 1</p>
+    </div>
+
+    <div class="divider"></div>
+
+    <footer>
+      This site is for educational purposes only. No pizzas will be delivered.
+    </footer>
+  </div>
+</body>
+</html>
